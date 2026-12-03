@@ -21,11 +21,12 @@ The ODS [jenkins shared library](https://github.com/opendevstack/ods-jenkins-sha
 4. [Node.js 20](nodejs20)
 5. [Node.js 22](nodejs22)
 6. [Node.js 24](nodejs24)
-6. [Python](python)
-7. [Rust](rust)
-8. [Scala & SBT](scala)
-9. [Terraform 2306](terraform-2306)
-10. [Terraform 2408](terraform-2408)
+7. [Node.js 26](nodejs26)
+8. [Python](python)
+9. [Rust](rust)
+10. [Scala & SBT](scala)
+11. [Terraform 2306](terraform-2306)
+12. [Terraform 2408](terraform-2408)
 
 ## OCP Config / Installation
 
