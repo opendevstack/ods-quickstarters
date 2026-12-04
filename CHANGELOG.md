@@ -9,6 +9,7 @@
 
 ### Fixed
 - jenkins-agent-terraform-2306: Node 24 LTS, CA store refresh for eMudhra/emSign (pip>=26.2.2, certifi>=2026.10.23, ca-certificates, uv 0.13.5) ([#1176](https://github.com/opendevstack/ods-quickstarters/pull/1176))
+- jenkins-agent-terraform-2306: builds on base images that ship curl-minimal; the full curl package is no longer installed ([#1176](https://github.com/opendevstack/ods-quickstarters/pull/1176))
 
 ### Removed
 - jenkins-agent-terraform-2306: Python 3.8 and 3.9 (EOL, and no pip release with the CA fix supports them); install them on demand with `uv python install 3.8` / `3.9` ([#1176](https://github.com/opendevstack/ods-quickstarters/pull/1176))
